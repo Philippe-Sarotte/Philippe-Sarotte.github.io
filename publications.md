@@ -11,6 +11,19 @@ permalink: /publications/
 
 <div class="publication" markdown="1">
 
+### Interference Queueing Networks: A Mean-Field Approach in the Geometric Setting
+
+Philippe Sarotte, Nahuel Soprano-Loto, François Baccelli
+
+*Preprint*, 2026.
+
+[arXiv:2612.07287](https://arxiv.org/abs/2612.07287){:target="_blank" rel="noopener"} ·
+[Code](https://github.com/Philippe-Sarotte/Interference-Queueing-Networks-A-Mean-Field-Approach-in-the-Geometric-Setting){:target="_blank" rel="noopener"}
+
+</div>
+
+<div class="publication" markdown="1">
+
 ### Interference Queueing Networks: A Replica Mean-Field Approach in the Symmetric Setting
 
 Philippe Sarotte, Nahuel Soprano-Loto, François Baccelli
